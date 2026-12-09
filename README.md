@@ -33,11 +33,13 @@ A collaborative coding workspace with a shared Monaco editor, voice and screen s
 ## Open Source Contributions
 
 <!-- CONTRIBUTIONS:START -->
-**21 merged pull requests** in other public repositories.
+**23 merged pull requests** in other public repositories.
 
 ### [fossasia/eventyay](https://github.com/fossasia/eventyay)
 
 <ul>
+<li><a href="https://github.com/fossasia/eventyay/pull/8140">#8140</a> — fix(presale): hide ended ticket variants</li>
+<li><a href="https://github.com/fossasia/eventyay/pull/7995">#7995</a> — fix(checkin): preserve pop-up fields when copying lists</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/7362">#7362</a> — fix(vouchers): validate duplicate bulk codes without a prefix</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/5751">#5751</a> — fix(schedule): make schedule import version timestamp timezone-aware</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/6022">#6022</a> — fix(tickets): wrap the event timezone in ZoneInfo where a tzinfo is required</li>
@@ -120,9 +122,9 @@ A collaborative coding workspace with a shared Monaco editor, voice and screen s
 ## GitHub Activity
 
 <!-- METRICS:START -->
-**22 public repositories** · **0 stars on original repositories** · **8 followers** · **21 merged external PRs**
+**22 public repositories** · **0 stars on original repositories** · **9 followers** · **23 merged external PRs**
 
-<sub>Public GitHub data · Updated 2026-12-08 UTC · Fork stars excluded</sub>
+<sub>Public GitHub data · Updated 2026-12-09 UTC · Fork stars excluded</sub>
 <!-- METRICS:END -->
 
 [Public repositories →](https://github.com/techvoyager-varun?tab=repositories) · [Contribution history →](https://github.com/techvoyager-varun?tab=overview)
