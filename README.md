@@ -33,11 +33,12 @@ A collaborative coding workspace with a shared Monaco editor, voice and screen s
 ## Open Source Contributions
 
 <!-- CONTRIBUTIONS:START -->
-**23 merged pull requests** in other public repositories.
+**24 merged pull requests** in other public repositories.
 
 ### [fossasia/eventyay](https://github.com/fossasia/eventyay)
 
 <ul>
+<li><a href="https://github.com/fossasia/eventyay/pull/8201">#8201</a> — feat(forms): add an Other option to Tickets and Talks questions</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/8140">#8140</a> — fix(presale): hide ended ticket variants</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/7995">#7995</a> — fix(checkin): preserve pop-up fields when copying lists</li>
 <li><a href="https://github.com/fossasia/eventyay/pull/7362">#7362</a> — fix(vouchers): validate duplicate bulk codes without a prefix</li>
@@ -122,9 +123,9 @@ A collaborative coding workspace with a shared Monaco editor, voice and screen s
 ## GitHub Activity
 
 <!-- METRICS:START -->
-**22 public repositories** · **0 stars on original repositories** · **9 followers** · **23 merged external PRs**
+**22 public repositories** · **0 stars on original repositories** · **9 followers** · **24 merged external PRs**
 
-<sub>Public GitHub data · Updated 2026-12-15 UTC · Fork stars excluded</sub>
+<sub>Public GitHub data · Updated 2026-12-16 UTC · Fork stars excluded</sub>
 <!-- METRICS:END -->
 
 [Public repositories →](https://github.com/techvoyager-varun?tab=repositories) · [Contribution history →](https://github.com/techvoyager-varun?tab=overview)
