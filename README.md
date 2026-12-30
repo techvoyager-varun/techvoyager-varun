@@ -16,12 +16,12 @@
 
 ## Projects
 
-### 🎬 [Filmory](https://github.com/techvoyager-varun/Filmory)
+### 🎬 [Borrow Space](https://github.com/techvoyager-varun/Filmory](https://github.com/techvoyager-varun/BorrowSpace)
 
-AI-powered movie discovery with personalized recommendations, watchlists, and explainable ranking. Combines neural collaborative filtering, sequential transformers, and adaptive re-ranking.
+Borrow disk space from spare drives or a computer on your Wi-Fi. Verify transfers and read encrypted wireless files on demand. Windows, macOS and Linux.
 
 **Built with:** React · TypeScript · FastAPI · PyTorch · PostgreSQL  
-[Explore the source →](https://github.com/techvoyager-varun/Filmory)
+[Explore the source →](https://github.com/techvoyager-varun/Filmory](https://github.com/techvoyager-varun/BorrowSpace)
 
 ### 👨‍💻 [CodeCollab](https://github.com/techvoyager-varun/CodeCollab)
 
