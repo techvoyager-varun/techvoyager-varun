@@ -16,12 +16,12 @@
 
 ## Projects
 
-### 🎬 [Borrow Space](https://github.com/techvoyager-varun/Filmory](https://github.com/techvoyager-varun/BorrowSpace)
+### 🎬 [Borrow Space](https://github.com/techvoyager-varun/BorrowSpace)
 
 Borrow disk space from spare drives or a computer on your Wi-Fi. Verify transfers and read encrypted wireless files on demand. Windows, macOS and Linux.
 
 **Built with:** React · TypeScript · FastAPI · PyTorch · PostgreSQL  
-[Explore the source →](https://github.com/techvoyager-varun/Filmory](https://github.com/techvoyager-varun/BorrowSpace)
+[Explore the source →](https://github.com/techvoyager-varun/BorrowSpace)
 
 ### 👨‍💻 [CodeCollab](https://github.com/techvoyager-varun/CodeCollab)
 
